@@ -71,6 +71,49 @@ _itálico_ pode ser obtido metendo a palavra/frase pretendida entre um _ no inic
 
 Para criar links
 
-* Link para um site: [Github] (https://github.com) 
+* Link para um site: [Github](https://github.com) 
 * Link para um secção na mesma página: [voltar para o inicio](#a-sintaxe-basica-do-markdown)
-*Link para um ficheiro no repositório: [README]()  
+* Link para um ficheiro no repositório: [README](../blob/main/README.md)  
+* Link para outra página do wiki: **TODO**
+
+Utilizando links de referência:
+
+[github]: http://github.com
+[google]: http://google.com
+[ualg]: http://ualg.pt
+
+Podem utilizar o [site do Google][google] para obter informação sobre a [UALG][ualg] e o [github].
+
+##Imagens 
+
+Inserir uma imagem é como um link, mas procedido de um ponto de exclamação !
+
+![markdown](http://seekicon.com/free-icon-download/markdown_4.png)
+
+## Código
+
+Para inserir código numa linha mete-se o código entre `print("HELLO WORLD")`...
+
+Para inserir blocos de código mete-se entre ``` (três)
+
+```python
+if __name__ == '__main__':
+    print("Hello World!")
+```
+
+##Citação de texto
+
+para "citar" um texto deve-se iniciar a linha com >
+
+> era uma vez...
+> uma turma de TI
+> que queria um intervalo
+>
+> deixei uma linha em branco 
+> antes desta
+
+---
+
+
+
+
