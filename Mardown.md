@@ -67,6 +67,10 @@ _itálico_ pode ser obtido metendo a palavra/frase pretendida entre um _ no inic
 
 ``texto de espaçamento fixo`` onsegue-se metendo dois `` no inicio dois `` no fim 
 
+## Links
 
+Para criar links
 
-
+* Link para um site: [Github] (https://github.com) 
+* Link para um secção na mesma página: [voltar para o inicio](#a-sintaxe-basica-do-markdown)
+*Link para um ficheiro no repositório: [README]()  
