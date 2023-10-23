@@ -74,7 +74,7 @@ Para criar links
 * Link para um site: [Github](https://github.com) 
 * Link para um secção na mesma página: [voltar para o inicio](#a-sintaxe-basica-do-markdown)
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)  
-* Link para outra página do wiki: **TODO**
+* Link para outra página do wiki: [página da sintaxe estendida](Sintaxe-Estendida)
 
 Utilizando links de referência:
 
