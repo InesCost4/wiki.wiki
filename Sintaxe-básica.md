@@ -96,7 +96,7 @@ Para inserir código numa linha mete-se o código entre `print("HELLO WORLD")`..
 
 Para inserir blocos de código mete-se entre ``` (três)
 
-```python
+```
 if __name__ == '__main__':
     print("Hello World!")
 ```
