@@ -34,7 +34,7 @@ Na prática utilizam-se símbolos diferentes para níveis diferentes
 * item 1
   + subitem 1.1
   + subitem 1.2
-  + subsubitem 1.2.1
+    + subsubitem 1.2.1
   + subitem 1.3
 + item 2
 
